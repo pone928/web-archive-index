@@ -10,6 +10,9 @@ https://popolog11.blogspot.com/
 
 US tax, personal finance and market analysis, Monday / Wednesday / Friday.
 
+- **[0% Federal Capital Gains Before Dec. 31: 3 Traps](https://popolog11.blogspot.com/2026/12/0-federal-capital-gains-before-dec-31-3.html)**<br>
+  <sub>December 14, 2026</sub> The 0% federal rate is a bracket ceiling, not a permission slip. Works through the 2026 limits ($49,450 single, $98,900 joint, $66,200 head of household), why ordinary income fills the stack first, and how the same gain still moves ACA MAGI, Social Security taxation and Medicare IRMAA — plus the state tax and wash-sale confusion that surrounds it.
+
 - **[Sold Stocks at a Loss? How IRA Buys Erase Your Tax Break](https://popolog11.blogspot.com/2026/12/sold-stocks-at-loss-how-ira-buys-erase.html)**<br>
   <sub>December 8, 2026</sub> A $4,000 loss taken in December can be wiped out for good when the replacement buy lands inside a Roth or Traditional IRA. Works through the 61-day window, the dividend-reinvestment and 1099-B gaps, and why Rev. Rul. 2008-5 leaves no basis to recover later.
 
@@ -34,4 +37,4 @@ Notes from a Seoul-born office worker in Tokyo: work, everyday costs, and the sm
 - **[年賀状は12月20日から受付。それより早く出すと年内に届いてしまう](https://www.seoultokyodays.com/2026/12/1220.html)**<br>
   <sub>December 8, 2026</sub> New Year cards start later this year, on December 20, five days behind last year, and posting before that date means the card arrives as ordinary mail before the year is out. Also the 5.6億枚 print run, down from 7.5億.
 
-Last updated: December 12, 2026.
+Last updated: December 14, 2026.

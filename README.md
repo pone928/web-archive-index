@@ -1,6 +1,6 @@
 # Web archive index
 
-A short list of posts I keep coming back to. Two blogs, both updated a few times a week: one works through US tax and personal finance questions, the other is a running diary of ordinary life in Tokyo.
+A short list of posts I keep coming back to. Three blogs: one works through US tax and personal finance questions, one is a running diary of ordinary life in Tokyo, and one decodes appliance, car OBD-II and home-tech error codes with what the parts and repairs cost.
 
 These are links to the originals, not copies.
 
@@ -37,4 +37,19 @@ Notes from a Seoul-born office worker in Tokyo: work, everyday costs, and the sm
 - **[年賀状は12月20日から受付。それより早く出すと年内に届いてしまう](https://www.seoultokyodays.com/2026/12/1220.html)**<br>
   <sub>December 8, 2026</sub> New Year cards start later this year, on December 20, five days behind last year, and posting before that date means the card arrives as ordinary mail before the year is out. Also the 5.6億枚 print run, down from 7.5億.
 
-Last updated: December 14, 2026.
+## CodeCostFix
+
+https://www.codecostfix.com/
+
+Appliance, car OBD-II and home-tech error codes: what the code means, the DIY checks, and parts versus professional repair costs.
+
+- **[Samsung Washer 5C Error: DIY Drain Fix & Repair Cost](https://www.codecostfix.com/2026/12/samsung-washer-5c-error-diy-drain-fix-repair-cost.html)**<br>
+  <sub>December 15, 2026</sub> Samsung groups 5C, 5E and nd as one no-drain fault. Start with the drain hose height and the pump filter for $0, then compare a $54.93 to $155.95 Samsung drain pump against a $150 to $400 professional repair — and the 50 percent rule for calling the washer a loss.
+
+- **[P0420 Code Meaning: O2 Sensor vs Catalytic Converter Repair Cost](https://www.codecostfix.com/2026/12/p0420-code-meaning-o2-sensor-vs-catalytic-converter-repair-cost.html)**<br>
+  <sub>December 15, 2026</sub> P0420 says the bank 1 catalyst is below threshold, not that the converter is dead. Works through the O2 sensor readings, the 2026 parts and labor ranges for both repairs, the warranty check, and the test order to run before authorizing a new catalytic converter.
+
+- **[Nest Thermostat E74 Error: Furnace Fuse Fix & HVAC Cost](https://www.codecostfix.com/2026/12/nest-thermostat-e74-error-furnace-fuse-fix-hvac-cost.html)**<br>
+  <sub>December 15, 2026</sub> E74 means the Nest thermostat sees no power on its Rh wire. Check the breaker, a $7 furnace blade fuse and a $25 Power Connector before booking a $250 HVAC call — plus what the visit actually bills and when the fault sits upstream at the furnace.
+
+Last updated: December 16, 2026.

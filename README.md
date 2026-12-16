@@ -52,4 +52,7 @@ Appliance, car OBD-II and home-tech error codes: what the code means, the DIY ch
 - **[Nest Thermostat E74 Error: Furnace Fuse Fix & HVAC Cost](https://www.codecostfix.com/2026/12/nest-thermostat-e74-error-furnace-fuse-fix-hvac-cost.html)**<br>
   <sub>December 15, 2026</sub> E74 means the Nest thermostat sees no power on its Rh wire. Check the breaker, a $7 furnace blade fuse and a $25 Power Connector before booking a $250 HVAC call — plus what the visit actually bills and when the fault sits upstream at the furnace.
 
+- **[LG Dryer d80 & d90 Flow Sense Error: Vent Cleaning vs Repair Cost](https://www.codecostfix.com/2026/12/lg-dryer-d80-d90-flow-sense-error-vent-cleaning-vs-repair-cost.html)**<br>
+  <sub>December 16, 2026</sub> An LG dryer d80 code means the exhaust duct is about 80% blocked, while d90 ends the cycle on its own. Runs the free built-in installation test, then compares a $32.49 to $41.99 cleaning kit and a $104 to $188 professional vent cleaning against the $17.55 to $103.35 parts that matter when the duct is already clear.
+
 Last updated: December 16, 2026.

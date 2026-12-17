@@ -61,4 +61,7 @@ Appliance, car OBD-II and home-tech error codes: what the code means, the DIY ch
 - **[LG Refrigerator Er IF: Ice Maker Fan Defrost vs Repair Cost](https://www.codecostfix.com/2026/12/lg-refrigerator-er-if-fan-defrost-vs-repair-cost.html)**<br>
   <sub>December 17, 2026</sub> Er IF means the ice-making fan stopped reporting speed to the LG main board for 65 seconds, and LG says frost on the fan is the usual cause. Starts with the $0 test — a 2-minute reset, then unplugging for 4 to 8 hours with the doors open after the food moves to a cooler at or below 40°F — before pricing the ice room fan motor at $116.81 to $153.80 (ABA72913415) and $155.95 to $159.78 for the 4-wire ABA72913426, against Angi's general $100 to $300 ice maker repair. Also separates Er IF from Er FF, Er rF and Er CF, which share the same feedback test.
 
-Last updated: December 17, 2026.
+- **[P0300–P0304 Misfire Codes: What a Coil Swap Can Tell You](https://www.codecostfix.com/2026/12/p0300-p0304-misfire-codes-coil-swap-test-cost.html)**<br>
+  <sub>December 17, 2026</sub> P0300 means the computer counted misfires without naming a cylinder; P0301 to P0304 name the hole. Walks the engine-off swap test — move that coil to a neighbour, clear the code, drive until the monitor runs, read where the misfire lands — then prices sampled RockAuto coils at $14.79 to $96.79 and plugs at $3.99 to $15.17 against RepairPal's $124 to $306 for one coil fitted and $208 to $559 for a plug set on the 2019 F-150, Camry, CR-V and Silverado. Also covers the coolant-pressure, injector and AFM-lifter branches that no coil or plug reaches.
+
+Last updated: December 18, 2026.

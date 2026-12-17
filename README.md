@@ -58,4 +58,7 @@ Appliance, car OBD-II and home-tech error codes: what the code means, the DIY ch
 - **[P0128 Code Fix: Coolant Thermostat DIY vs Mechanic Repair Cost](https://www.codecostfix.com/2026/12/p0128-code-fix-coolant-thermostat-diy-vs-mechanic-repair-cost.html)**<br>
   <sub>December 17, 2026</sub> P0128 means the thermostat monitor watched a warm-up that ran past its window, not that a sensor failed. Works through the free driveway tests — ECT against intake air, the live warm-up graph, the upper-hose infrared reading — then prices a $5.79 to $44.99 valve and $18 coolant against a $390 to $771 shop bill on the F-150, RAV4 and Camry, CR-V and Civic, and Silverado, and explains why the shop's parts line is not the same purchase as the valve you buy yourself.
 
+- **[LG Refrigerator Er IF: Ice Maker Fan Defrost vs Repair Cost](https://www.codecostfix.com/2026/12/lg-refrigerator-er-if-fan-defrost-vs-repair-cost.html)**<br>
+  <sub>December 17, 2026</sub> Er IF means the ice-making fan stopped reporting speed to the LG main board for 65 seconds, and LG says frost on the fan is the usual cause. Starts with the $0 test — a 2-minute reset, then unplugging for 4 to 8 hours with the doors open after the food moves to a cooler at or below 40°F — before pricing the ice room fan motor at $116.81 to $153.80 (ABA72913415) and $155.95 to $159.78 for the 4-wire ABA72913426, against Angi's general $100 to $300 ice maker repair. Also separates Er IF from Er FF, Er rF and Er CF, which share the same feedback test.
+
 Last updated: December 17, 2026.

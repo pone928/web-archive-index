@@ -55,4 +55,7 @@ Appliance, car OBD-II and home-tech error codes: what the code means, the DIY ch
 - **[LG Dryer d80 & d90 Flow Sense Error: Vent Cleaning vs Repair Cost](https://www.codecostfix.com/2026/12/lg-dryer-d80-d90-flow-sense-error-vent-cleaning-vs-repair-cost.html)**<br>
   <sub>December 16, 2026</sub> An LG dryer d80 code means the exhaust duct is about 80% blocked, while d90 ends the cycle on its own. Runs the free built-in installation test, then compares a $32.49 to $41.99 cleaning kit and a $104 to $188 professional vent cleaning against the $17.55 to $103.35 parts that matter when the duct is already clear.
 
-Last updated: December 16, 2026.
+- **[P0128 Code Fix: Coolant Thermostat DIY vs Mechanic Repair Cost](https://www.codecostfix.com/2026/12/p0128-code-fix-coolant-thermostat-diy-vs-mechanic-repair-cost.html)**<br>
+  <sub>December 17, 2026</sub> P0128 means the thermostat monitor watched a warm-up that ran past its window, not that a sensor failed. Works through the free driveway tests — ECT against intake air, the live warm-up graph, the upper-hose infrared reading — then prices a $5.79 to $44.99 valve and $18 coolant against a $390 to $771 shop bill on the F-150, RAV4 and Camry, CR-V and Civic, and Silverado, and explains why the shop's parts line is not the same purchase as the valve you buy yourself.
+
+Last updated: December 17, 2026.

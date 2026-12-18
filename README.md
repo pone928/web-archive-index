@@ -64,4 +64,7 @@ Appliance, car OBD-II and home-tech error codes: what the code means, the DIY ch
 - **[P0300–P0304 Misfire Codes: What a Coil Swap Can Tell You](https://www.codecostfix.com/2026/12/p0300-p0304-misfire-codes-coil-swap-test-cost.html)**<br>
   <sub>December 17, 2026</sub> P0300 means the computer counted misfires without naming a cylinder; P0301 to P0304 name the hole. Walks the engine-off swap test — move that coil to a neighbour, clear the code, drive until the monitor runs, read where the misfire lands — then prices sampled RockAuto coils at $14.79 to $96.79 and plugs at $3.99 to $15.17 against RepairPal's $124 to $306 for one coil fitted and $208 to $559 for a plug set on the 2019 F-150, Camry, CR-V and Silverado. Also covers the coolant-pressure, injector and AFM-lifter branches that no coil or plug reaches.
 
+- **[Rheem Tankless Error 11 & 12: Check Gas and Venting First](https://www.codecostfix.com/2026/12/rheem-tankless-error-11-12-gas-venting-flame-rod-cost.html)**<br>
+  <sub>December 18, 2026</sub> Rheem tankless Error 11 means no flame was detected after two ignition attempts; Error 12 means a flame lit and was lost three times. Gas supply, the gas filter and venting come before any part, and the owner's manual allows only an outside visual check and a conditional reset — then compares sampled flame rods at $15.92 to $35.22, an igniter coil plus electrode at $35.33 and a gas control valve at $176.84 against Angi's 2026 tankless repair ranges of $150 to $800.
+
 Last updated: December 18, 2026.

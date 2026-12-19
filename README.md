@@ -67,4 +67,7 @@ Appliance, car OBD-II and home-tech error codes: what the code means, the DIY ch
 - **[Rheem Tankless Error 11 & 12: Check Gas and Venting First](https://www.codecostfix.com/2026/12/rheem-tankless-error-11-12-gas-venting-flame-rod-cost.html)**<br>
   <sub>December 18, 2026</sub> Rheem tankless Error 11 means no flame was detected after two ignition attempts; Error 12 means a flame lit and was lost three times. Gas supply, the gas filter and venting come before any part, and the owner's manual allows only an outside visual check and a conditional reset — then compares sampled flame rods at $15.92 to $35.22, an igniter coil plus electrode at $35.33 and a gas control valve at $176.84 against Angi's 2026 tankless repair ranges of $150 to $800.
 
-Last updated: December 18, 2026.
+- **[Bosch Dishwasher E15: Where a Leak Starts and What It Costs](https://www.codecostfix.com/2026/12/bosch-dishwasher-e15-base-pan-leak-repair-cost.html)**<br>
+  <sub>December 18, 2026</sub> Bosch E15 means the safety switch found water in the base pan and the leak protection system has activated. Bosch US says to turn off the water inflow, stop using the dishwasher and call 1-800-944-2904 — not to switch off the breaker, because AquaStop protection needs power. Lists the possible leak paths (not a ranking), what an owner can check without opening a panel, sampled parts from $17.28 to $175.51, and HomeAdvisor's $160 to $300 and Angi's $175 to $325 repair ranges.
+
+Last updated: December 19, 2026.

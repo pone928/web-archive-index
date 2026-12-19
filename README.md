@@ -70,4 +70,7 @@ Appliance, car OBD-II and home-tech error codes: what the code means, the DIY ch
 - **[Bosch Dishwasher E15: Where a Leak Starts and What It Costs](https://www.codecostfix.com/2026/12/bosch-dishwasher-e15-base-pan-leak-repair-cost.html)**<br>
   <sub>December 18, 2026</sub> Bosch E15 means the safety switch found water in the base pan and the leak protection system has activated. Bosch US says to turn off the water inflow, stop using the dishwasher and call 1-800-944-2904 — not to switch off the breaker, because AquaStop protection needs power. Lists the possible leak paths (not a ranking), what an owner can check without opening a panel, sampled parts from $17.28 to $175.51, and HomeAdvisor's $160 to $300 and Angi's $175 to $325 repair ranges.
 
+- **[P0442, P0455 & P0456 EVAP Leak: Gas Cap vs Purge Valve Cost](https://www.codecostfix.com/2026/12/p0442-p0455-p0456-evap-leak-gas-cap-vs-purge-valve-cost.html)**<br>
+  <sub>December 19, 2026</sub> P0456 is the very small EVAP leak class, P0442 the small leak and P0455 the large leak — and the 0.020 and 0.040 inch figures are test-orifice thresholds, not a measured hole. Checks the gas cap first (sampled at $2.41 to $20.89) before a purge valve ($21.79 to $140.79, tank-mounted assemblies to $529.79) or charcoal canister ($69.79 to $393.79), then compares RepairPal's 2019 total repair estimates across six selected 2019 models, with the stop-first rule for fuel smell, a leak or black smoke.
+
 Last updated: December 19, 2026.

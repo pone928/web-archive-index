@@ -135,4 +135,13 @@ Appliance, car OBD-II and home-tech error codes: what the code means, the DIY ch
 - **[Toyota C1201: A $2 Cap or $2,480 Converter Behind VSC Off?](https://www.codecostfix.com/2026/12/toyota-c1201-vsc-trac-off-check-engine-cost.html)**<br>
   <sub>December 29, 2026</sub> Toyota's service manuals define C1201 as “Engine Control System Malfunction” stored by the skid control ECU — the stability computer shuts off VSC and TRAC because the engine computer set a P-code, so the fix starts with that engine code, not the ABS system. Thirteen manual pages (2003–2018) give the detection condition and the controls prohibited by model (5 s at 500 rpm, 1 s on the 2016 RAV4 diesel, 0.5 s on the Tundra); the guide runs the $0 checks first (gas cap $2.41 to $10.54, OEM $21.05), then purge valve $63.79 to $140.79, ignition coil $14.79 to $96.79, O2 sensor $24.79 to $191.79, MAF sensor $31.99 to $170.79, coolant temperature sensor $6.76 to $71.79 and thermostat $6 to $45, against RepairPal national repairs from $210 to $251 (purge valve) up to $2,280 to $2,480 (catalytic converter), with an ECM replacement at $1,122 to $1,192 as the last step.
 
+## ErrorCodeFix
+
+https://errorcodefixes.blogspot.com/
+
+Software, app and OS error codes for Windows, macOS and iOS, browsers, Microsoft 365, chat and calls, gaming and GPU, and dev tools: what the error means, the cause branches, the exact commands, and the time and repair cost.
+
+- **[Windows Update Error 0x80070002: Why It Fails, What Fixes It](https://errorcodefixes.blogspot.com/2026/12/windows-update-error-0x80070002-fix.html)**<br>
+  <sub>December 30, 2026</sub> 0x80070002 is Win32 error 2, ERROR_FILE_NOT_FOUND — a missing or corrupt update file, not a dead PC. Works through the four cause branches (cache, clock, a stray disk or system partition, corrupt system files), the $0 two-minute checks first, then why renaming SoftwareDistribution beats deleting it, DISM before SFC with what CBS.log names, and Fix problems using Windows Update or an in-place upgrade as the last step. Time and cost: 10–25 min cache and clock reset, 15–45 min DISM plus SFC at $0, against Geek Squad's $149.99 operating-system repair and Microsoft's $499 per-incident support.
+
 Last updated: December 26, 2026.

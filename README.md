@@ -28,6 +28,69 @@ https://www.seoultokyodays.com/
 
 Notes from a Seoul-born office worker in Tokyo: work, everyday costs, and the small differences between Korea and Japan.
 
+- **[ダイキンエコキュートのエラー740・750・H76。修理費はいくらか](https://www.seoultokyodays.com/2027/01/daikin-ecocute-error-740-750-h76-2027.html)**<br>
+  <sub>January 1, 2027</sub> Daikin EcoCute errors 740, 750 and H76 are all communication failures between remote and tank: 740 the kitchen remote, 750 the bath remote, H76 both. Reference repairs including tax are ¥75,000–¥116,000 for 740, ¥80,000–¥122,000 for 750 and ¥52,000–¥122,000 for H76, and the call-out inspection alone is ¥20,400–¥31,200. Also New Year's Day answering, when not to put a tripped breaker back, and the 10-year line between repairing and replacing.
+
+- **[大みそか、お湯が出ない。ノーリツ給湯器エラー12・14・76・140と修理費](https://www.seoultokyodays.com/2026/12/noritz-water-heater-error-12-14-76-140-2026.html)**<br>
+  <sub>December 31, 2026</sub> Noritz water heater errors 12, 14, 76, 140 and 16 split into what the owner can check and what needs a technician: 14 and 140 are the overheat safety device and Noritz states repair is required; 12 is a flame that stopped mid-burn (gas supply on gas units, kerosene level on oil units); 76 is remote-to-unit communication; 16 means water hotter than set. Reference prices including tax, the ¥3,300 call-out cap and diagnosis: 12 ¥15,000–¥48,500 gas / ¥15,000–¥110,000 oil, 14 ¥24,000–¥72,500 / ¥110,000, 76 ¥18,000–¥48,500 / ¥55,000, 140 ¥5,000–¥88,000 / ¥110,000; 16 is quote-only.
+
+- **[三菱霧ヶ峰エアコンのランプが全部点滅したとき。数字1・3・5の意味と修理費](https://www.seoultokyodays.com/2026/12/mitsubishi-kirigamine-aircon-lamp-blinking-repair-2026.html)**<br>
+  <sub>December 30, 2026</sub> Every lamp blinking on a Mitsubishi 霧ヶ峰 usually is not a fault — the up-down louvre flap not seated correctly does it, and Mitsubishi says so in writing. Blinking numbers such as 1, 3 and 5 do mean an indoor or outdoor unit fault: clear the outdoor unit's vents, unplug for about a minute and retry, then call with the number that was blinking. With no per-code price list, symptom estimates run ¥17,600–¥52,800 for electrical parts and boards and ¥23,100–¥136,400 for the refrigerant circuit or compressor; a quote-only visit is ¥5,390.
+
+- **[パナソニックエアコンのH11・H51・H52。本体リセットで直るか修理か](https://www.seoultokyodays.com/2026/12/panasonic-aircon-error-code-h11-h51-h52-2026.html)**<br>
+  <sub>December 29, 2026</sub> When a Panasonic aircon's orange timer lamp blinks, read the code first: H11 (indoor/outdoor communication) and H19 (indoor fan motor) go straight to inspection and repair, while the other H codes are answered by a unit reset — H51 and H52 after refitting the air filter. A blinking operation lamp during heating is only the defrost cycle. A visit is ¥4,950, or ¥7,150 on Sundays, holidays and after hours.
+
+- **[ダイキンエアコンのエラーコードU4・A5・A3。直せるものと修理費の目安](https://www.seoultokyodays.com/2026/12/daikin-aircon-error-code-u4-a5-a3-2026.html)**<br>
+  <sub>December 28, 2026</sub> Daikin room aircon codes U4, A5 and A3 are read on the remote while the operation lamp is blinking. A5 can clear with a filter wash and unplugging the unit for about a minute; U4 and A3 cannot. Daikin's own guide puts A3 at ¥30,000–¥80,000, A5 and U4 at ¥30,000–¥105,000 and U0 at ¥30,000–¥111,000, with a ¥8,500–¥25,300 inspection fee even if nothing is repaired. Also E5, E6, F3 and L5 at the outdoor unit.
+
+- **[温水洗浄便座のランプ点滅。どの点滅が故障で、修理はいくらか](https://www.seoultokyodays.com/2026/12/bidet-seat-lamp-blinking-repair-cost-2026.html)**<br>
+  <sub>December 27, 2026</sub> A washlet lamp blinking about 5 times a second is not a fault: on LIXIL's シャワートイレ it is the roughly 10-year inspection reminder, which only an inspector clears (¥10,340 for a one-toilet おまかせ点検). Check the power, stop valve and seat sensor first. Repairs start at ¥12,000 for a TOTO seat unit and ¥24,000 if the seat is not warming, and a visit that fixes nothing still bills ¥6,820 at TOTO, ¥7,920 at LIXIL, or a ¥4,950 call-out at パナソニック.
+
+- **[GalaxyでモバイルSuicaを使う。設定と機種変更の引き継ぎ](https://www.seoultokyodays.com/2026/12/galaxy-mobile-suica-osaifu-keitai-transfer-2026.html)**<br>
+  <sub>December 26, 2026</sub> Mobile Suica on a Galaxy needs three things an iPhone does not: the same Google account, the おサイフケータイ app and the NFC/おサイフケータイ setting. For a new phone, park the card on the old Galaxy first and receive it on the new one the same day; wipe the old phone first and the card is reissued instead, with the balance unusable until 5 a.m. the next day (a railway commuter pass comes back 10–15 minutes later, with a zero SF balance). Also the Samsung models without FeliCa, the ¥220 refund fee when moving across OSes, and JR East's December 26 to January 5 support slowdown.
+
+- **[給湯器のエラーコード11・111、自分で直せる範囲と修理費の目安](https://www.seoultokyodays.com/2026/12/water-heater-error-code-rinnai-noritz-2026.html)**<br>
+  <sub>December 25, 2026</sub> Water heater errors 11 and 111 mean it failed to ignite — unless every other gas appliance is out too, in which case the gas meter's shut-off comes first. 032 and 632 point at the drain plug, circulation filter or bath water level, and ノーリツ 290 and 562 at winter freezing, which can clear without a call; the same 562 on リンナイ is a bath-fill valve fault. Reference repair prices run ¥15,000–¥55,000 for 11/111, a リンナイ visit that fixes nothing is ¥9,900 at minimum (¥14,300 on holidays), and 888 or 88 is just the 10-year inspection notice.
+
+- **[クレジットカードの引き落としは12月28日、1月は4日と12日にずれる](https://www.seoultokyodays.com/2026/12/credit-card-payment-date-year-end-2026.html)**<br>
+  <sub>December 24, 2026</sub> Year-end bank closures move debit dates: 三井住友カード's 26th and 楽天カード's 27th both come out on Monday, December 28, while January's 2nd falls to January 4 and the 10th to January 12 (January 10 is a Sunday and the 11th is 成人の日). Money should be in the account by the business day before — December 25, December 30 and January 8, with イオンカード naming December 30 in writing — and the post lists the retry dates and fees when a debit fails.
+
+- **[忘年会の会費の硬貨、ATM入金は平日昼だけ。100枚と手数料の壁](https://www.seoultokyodays.com/2026/12/coin-atm-deposit-fee-2026.html)**<br>
+  <sub>December 23, 2026</sub> Coins go into an ATM only on weekday daytime hours — 8:45 to 18:00 at 三菱UFJ, 三井住友 and みずほ, 7:00 to 18:00 at ゆうちょ — 100 coins per deposit, and not at convenience-store ATMs at all. The big three charge nothing for their own accounts; ゆうちょ takes ¥110 for 1 to 25 coins, ¥220 for 26 to 50 and ¥330 for 51 to 100. Told through a ¥72,000 year-end party pot (18 people at ¥4,000) that came in with 120 coins.
+
+- **[年末のふるさと納税、ワンストップ特例は5団体まで。期限は1月10日](https://www.seoultokyodays.com/2026/12/furusato-onestop-deadline-2026.html)**<br>
+  <sub>December 22, 2026</sub> A 2026 ふるさと納税 has to be paid by December 31; January counts as 2027. The ワンストップ特例 is for salaried workers who file no return, covers up to 5 municipalities and its form must reach them by January 10, 2027 — 港区 accepts to January 12, 北九州市 only January 10 — and filing a return for anything else, such as the medical expense deduction, voids it. Walks the ¥2,000 own share on a ¥30,000 gift and the traps left to the last week.
+
+- **[PayPayの出金は年内、12月29日4:59が目安。ゆうちょは25日](https://www.seoultokyodays.com/2026/12/paypay-withdrawal-year-end-2026.html)**<br>
+  <sub>December 21, 2026</sub> To move PayPay balance to a bank account before the year is out, the cut-off works out to 4:59 a.m. on December 29 — and 4:59 a.m. on December 25 if the bank is ゆうちょ. The dates are the writer's own calculation from PayPay's usual schedule table and this year's bank holidays, not a published year-end notice. Also: PayPayマネーライト cannot be sent back to a bank, and a withdrawal to an account at any other bank costs ¥100 per time.
+
+- **[杉並区のコンビニ交付が年末年始止まる。住民票は28日23時まで](https://www.seoultokyodays.com/2026/12/resident-certificate-year-end-2026.html)**<br>
+  <sub>December 20, 2026</sub> Suginami ward's コンビニ交付 service stops all day from December 29 to January 3, and the ward office and branch offices are closed the same days; the last 住民票 of the year is 23:00 on December 28 at a convenience store (¥200) or 17:00 at the counter (¥300). Also the residents who cannot use it, 3 wrong PINs locking the card, expired 電子証明書, and what a foreign resident's 住民票 shows next to Korea's 住民登録謄本.
+
+- **[アプリからのチャージが止まる2時から4時、現金で足す場所](https://www.seoultokyodays.com/2026/12/mobile-suica-charge-window-2026.html)**<br>
+  <sub>December 19, 2026</sub> Mobile Suica stops app top-ups every night from 2:00 to 4:00, the same hours as the New Year's Eve all-night trains (山手線 1:00 to about 4:50, 中央・総武線 0:10 to about 4:40); the balance and commuter pass still work at the gates. Also where cash can top up during those hours, what the 2530 and 2320 errors mean, and a 1:00 to 4:00 maintenance on December 23 that halts every login-required operation.
+
+- **[MNP予約番号の有効期限は15日。年末年始に乗り換えるときの数え方](https://www.seoultokyodays.com/2026/12/mnp-reservation-number-expiration-2026.html)**<br>
+  <sub>December 18, 2026</sub> An MNP reservation number lasts 15 days counting the day it is issued: taken December 18 it expires January 1, taken December 28 it runs to January 11. Online sign-ups want margin on top — 10 days or more at NTTドコモ and UQ mobile, 7 at 楽天モバイル's web — and with holiday delivery delays the post says to take the number just before applying, not weeks ahead. Covers eSIM activation windows and what happens when the deadline passes before the line is switched.
+
+- **[12月31日から銀行が閉まる。年末年始の振込は届くのか](https://www.seoultokyodays.com/2026/12/year-end-bank-transfer-2026.html)**<br>
+  <sub>December 17, 2026</sub> Banks close December 31 to January 3, the last counter day of the year is December 30 (same-day transfers until 15:00), and payroll and 総合振込 wait until January 4 — individual transfers can still land during the closure. The post also reads the 総務 email that closed December expense claims on December 24 for a December 28 payment, maps salary on the 25th and rent falling on the 28th, and notes that Korean counters stayed open on New Year's Eve.
+
+- **[医療費控除はいくらから。10万円の壁と対象外の領収書](https://www.seoultokyodays.com/2026/12/medical-expense-deduction-2026.html)**<br>
+  <sub>December 16, 2026</sub> A year of receipts comes to ¥19,530, the December 11 fever clinic bill of ¥2,340 and ¥620 pharmacy included — ¥80,000 short of the ¥100,000 line. 医療費控除 starts above ¥100,000, or 5% of income for anyone earning under ¥2,000,000; flu shots, health checkups and a ¥248 convenience-store mask do not count, while the train and bus fare to appointments does. Also: Korea's year-end settlement returns 15% of medical costs above 3% of gross pay.
+
+- **[韓国旅行の話を聞いて、一度やめた帰省便を四千円高く買った](https://www.seoultokyodays.com/2026/12/korea-travel-new-year-seoul.html)**<br>
+  <sub>December 15, 2026</sub> A lunchtime question about a first trip to Seoul ends with him buying the ¥68,000 flight home he had walked away from on Sunday. Airport Railroad is 43 minutes for 13,000 won on the direct train and 59 minutes for 4,750 won on the all-stop; January 1 in Seoul leaves about half the shops shut, and the truly quiet holiday is ソルラル in February. The Dec 30 flight was ¥64,000 on Sunday and ¥68,000 two days later with 3 seats left; the February fare was still ¥31,000.
+
+- **[結露吸水テープを貼っても、窓の下の壁は朝までに濡れていた](https://www.seoultokyodays.com/2026/12/blog-post_14.html)**<br>
+  <sub>December 14, 2026</sub> ¥110 condensation tape from the 100-yen shop swelled full in one night and the overflow ran down to the wall under the window. At 24°C and 65% humidity the dew point is about 17°C while the glass sits near Tokyo's December average low of 3.8°C, and 日本板硝子, interviewed by Tokyo Gas, does not recommend プチプチ on glass. Today's fix: a ¥220 Daiso clear insulating curtain hung in front of the sash and a fresh ¥110 tape, ¥330 in all.
+
+- **[年末年始の休みが5日しかない理由は、就業規則に書いてあった](https://www.seoultokyodays.com/2026/12/5.html)**<br>
+  <sub>December 13, 2026</sub> The 総務 PDF says the office closes December 30 to January 3, and only 2 of those 5 days are weekdays. The reason is not the law — 行政機関の休日に関する法律 covers government offices and 労働基準法 35条 asks only for one day off a week — but the 42-page 就業規則, 第23条 of which lists 年末年始 as December 30 to January 3. Flights for those 5 days were ¥64,000 round trip against ¥31,000 for the first week of February, so the last paid day goes to February.
+
+- **[ホットクを家で焼いたら、砂糖が飛んできて手が止まった](https://www.seoultokyodays.com/2026/12/blog-post_12.html)**<br>
+  <sub>December 12, 2026</sub> A ¥398 bag of hotteok mix from Shin-Okubo, ¥258 black sugar and ¥248 mixed nuts — ¥1,102 for a batch meant to taste like the Seoul street stalls. At a 12°C room the dough took 1 hour 20 minutes instead of 40, the sugar flew up and hit the back of his hand, and 2 of the 6 came out round. About ¥53 apiece, plus oil on the kitchen wall to clean before 煤払い.
+
 - **[予防接種を先延ばしにしたまま、発熱外来は予約制だと知った](https://www.seoultokyodays.com/2026/12/blog-post_11.html)**<br>
   <sub>December 11, 2026</sub> A 37.3° fever on a Friday, a clinic that now sees fever patients by appointment only, and a ¥3,800 flu shot postponed since October. The day comes to ¥3,208, test included.
 
